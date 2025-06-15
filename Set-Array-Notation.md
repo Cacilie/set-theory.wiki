@@ -32,7 +32,7 @@ So we an say that
 
 ### Why?
 
-As exposed on the book "A first course in math logic and set theory" by Michael L. O'leary (2015)
+As exposed on the book "A First Course in Mathematical Logic and Set Theory" by [Michael L. O'Leary](https://learning.oreilly.com/search/?query=author%3A%22Michael%20L.%20O%27Leary%22&sort=relevance&highlight=true) (Wiley September 2015)
 
 > Never write {∅} for the empty set. This set has an element in it. (page 146. Chapter 3. Set Theory)
 
