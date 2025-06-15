@@ -34,7 +34,7 @@ So we an say that
 
 As exposed on the book "A First Course in Mathematical Logic and Set Theory" by [Michael L. O'Leary](https://learning.oreilly.com/search/?query=author%3A%22Michael%20L.%20O%27Leary%22&sort=relevance&highlight=true) (Wiley September 2015)
 
-> Never write {∅} for the empty set. This set has an element in it. (page 146. Chapter 3. Set Theory)
+> Never write {∅} for the empty set. This set has an element in it. (Michael L. O'Leary, p. 146)
 
 So if we shouldn't use {∅} for the empty set, then we shouldn't use [null] for the same in Array Set notation.
 
