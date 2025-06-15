@@ -22,4 +22,14 @@ E.g.
 
 ## How to represent an empty set in `array_set notation`
 
+In `array_set notation`, `[]` is equal to `new Set(null; Set(0){};`
+
+So we an say that
+
+`[ [] ]` is equal to `new Set( new Set(null) )` which is:
+
+`Set(1){ Set(0) {} }`
+
+### Why?
+
 
