@@ -32,9 +32,13 @@ So we an say that
 
 ### Why?
 
-O'Leary, Michael. A First Course in Mathematical Logic and Set Theory. Wiley. 2015.
+
 > Never write {∅} for the empty set. This set has an element in it. (Michael L. O'Leary, p. 146)
 
 So if we shouldn't use {∅} for the empty set, then we shouldn't use [null] for the same in Array Set notation.
+
+
+
+* O'Leary, Michael. A First Course in Mathematical Logic and Set Theory. Wiley. 2015.
 
 
