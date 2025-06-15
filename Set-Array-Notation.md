@@ -39,6 +39,9 @@ So if we shouldn't use {∅} for the empty set, then we shouldn't use [null] for
 
 
 
-* O'Leary, Michael. A First Course in Mathematical Logic and Set Theory. Wiley. 2015.
+***
+**Reference**
+
+* O'Leary, Michael. (2015) A First Course in Mathematical Logic and Set Theory. Wiley.
 
 
