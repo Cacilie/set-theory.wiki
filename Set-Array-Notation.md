@@ -1,6 +1,3 @@
-WIP
----
-
 ## What is it?
 
 `array_set notation` is a proposed way to represents sets using the array objects.
