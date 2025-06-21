@@ -19,7 +19,7 @@ E.g.
 
 ## How to represent an empty set in `array_set notation`
 
-In `array_set notation`, `[]` is equal to `new Set(null; Set(0){};`
+In `array_set notation`, `[]` is equal to `new Set(null); Set(0){};`
 
 So we an say that
 
